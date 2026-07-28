@@ -1,0 +1,15 @@
+### 1. Test Public Home Route
+GET https://flask-sec-app-ruaa-a5g8f2aee0ftanbd.canadacentral-01.azurewebsites.net/
+Accept: text/html
+
+###
+
+### 2. Test Login Route (Auth0 Redirect)
+GET https://flask-sec-app-ruaa-a5g8f2aee0ftanbd.canadacentral-01.azurewebsites.net/login
+Accept: text/html
+
+###
+
+### 3. Test Protected Route Unauthenticated (Triggers UNAUTHORIZED_ACCESS_ATTEMPT Log)
+GET https://flask-sec-app-ruaa-a5g8f2aee0ftanbd.canadacentral-01.azurewebsites.net/protected
+Accept: text/html
